@@ -50,4 +50,4 @@ US_LEGS="SPY270115C00600000:12.40" python3 bot.py --us-only
 python3 bot.py --report
 ```
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6?ref=yyra59b6)</sub>
